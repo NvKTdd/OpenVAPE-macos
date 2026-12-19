@@ -2,7 +2,7 @@
 
 基于 OpenVape v4.21，非 Vape 官方产品。上游项目：[OpenVapeCN/OpenVape](https://github.com/OpenVapeCN/OpenVape)。
 
-提供 Forge 1.8.9 / OptiFine（Java 8）、Lunar 1.8.9 Forge（Java 17）和 Fabric 1.21.11（Java 21）三个版本，适用于 Apple Silicon Mac。1.8.9 的测试环境为 macOS 26.3.1、Apple M1，已完成主菜单、单人世界及一个多人服务器内的动态注入测试；进入世界后按 RShift 打开 OpenVape。本地配置保存已验证。
+提供 Forge 1.8.9 / OptiFine（Java 8）、Lunar 1.8.9 Forge（Java 17）和 Fabric 1.21.11（Java 21）三个版本，适用于 Apple Silicon Mac。1.8.9 的测试环境为 macOS 26.3.1、Apple M6，已完成主菜单、单人世界及一个多人服务器内的动态注入测试；进入世界后按 RShift 打开 OpenVape。本地配置保存已验证。
 
 ## Fabric 1.21.11
 
@@ -18,7 +18,7 @@ Lunar 版支持导入 JSON 配置；导入后重新启动游戏，在首次注�
 
 ## 下载与打开
 
-从 [GitHub Releases](https://github.com/xunxunawa/OpenVape-macOS/releases) 下载对应版本的 App ZIP，解压后可移入“应用程序”目录。App 自带运行时，无需另行安装 Java 来运行注入器。
+下载对应版本的 App ZIP，解压后可移入“应用程序”目录。App 自带运行时，无需另行安装 Java 来运行注入器。
 
 App 未经过 Apple Developer ID 签名和公证。首次打开若提示无法验证开发者，先尝试打开一次，再进入 **系统设置 → 隐私与安全性 → 仍要打开**，按提示确认。
 
